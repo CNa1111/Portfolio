@@ -36,7 +36,7 @@ A lo largo de los proyectos se incorporarán herramientas como:
 
 Los proyectos estarán documentados con su planteamiento, metodología, herramientas utilizadas, análisis y resultados.
 
-El propósito es integrar ingeniería, datos y tecnología para comprender, mejorar y transformar los procesos industriales.**
+El propósito es integrar ingeniería, datos y tecnología para comprender, mejorar y transformar los procesos industriales. **
 
 *Portfolio en desarrollo. Nuevos proyectos y conocimientos se irán incorporando progresivamente.*
 
